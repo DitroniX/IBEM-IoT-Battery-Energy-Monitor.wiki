@@ -7,7 +7,8 @@ A single DC Current Offset is provided in the firmware, to easily 'zero' the cur
 1) Connect the board to the battery system.  
 	* *Importantly disconnect/switch out, any chargers/inverters etc. so no load or charge.*
 2) Take a current reading using the software serial monitor, OLED display or the web interface.
-3) Enter the 'current' value into the DCCurrentOffset.
+3) Enter the 'current' value into the DCCurrentOffset.  
+	* _This can be found in the adc.h include file._
 4) Reflash and calibration is complete.
 
 **Read the Zero Current value (in our example it is -1.70A)**
