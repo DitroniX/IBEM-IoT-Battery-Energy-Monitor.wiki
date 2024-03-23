@@ -1,10 +1,10 @@
 The IBEM board has dual parallel current sensors which are fed into separate ADS1115 channels, to provide an amalgamated current. 
 
-A single DC Current Offset is provided to easily 'zero' the current, whilst maintaining linear current readings.
+A single DC Current Offset is provided in the firmware, to easily 'zero' the current, whilst maintaining linear current readings.
 
 **The simple process to calibrate the current on your board is:**
 
-1) Connect the board to the battery system but disconnect and chargers/inverters etc.
+1) Connect the board to the battery system _but importantly disconnect/switch out, any chargers/inverters etc. so load or charge._
 2) Take a current reading using the software serial monitor, OLED display or the web interface.
 3) Enter the 'current' value into the DCCurrentOffset.
 4) Reflash and calibration is complete.
