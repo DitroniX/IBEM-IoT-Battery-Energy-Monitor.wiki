@@ -4,7 +4,8 @@ A single DC Current Offset is provided in the firmware, to easily 'zero' the cur
 
 **The simple process to calibrate the current on your board is:**
 
-1) Connect the board to the battery system _but importantly disconnect/switch out, any chargers/inverters etc. so load or charge._
+1) Connect the board to the battery system.  
+	* *Importantly disconnect/switch out, any chargers/inverters etc. so load or charge.*
 2) Take a current reading using the software serial monitor, OLED display or the web interface.
 3) Enter the 'current' value into the DCCurrentOffset.
 4) Reflash and calibration is complete.
