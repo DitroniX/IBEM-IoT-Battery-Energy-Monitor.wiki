@@ -34,7 +34,7 @@ https://www.pjrc.com/teensy/td_libs_OneWire.html
 
 ***
 
-Example temperature outputs using IBEM Test Code and two probes
+**Example temperature outputs using IBEM Test Code and two probes**
 
 ROM = 28 DE FE 75 13 21 1 11    Chip = DS18B20
 
@@ -49,7 +49,7 @@ Data = 1 51 1 4B 46 7F FF C 10 AB  (CRC=AB)
 
 Temperature:  21.06 Celsius   69.91 Fahrenheit
 
-IBEM Proto with 2 Temperature Probe Sensors
+_IBEM Proto with 2 Temperature Probe Sensors under test_
 ![IBEM Proto with 2 Temperature Probe Sensors](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20Proto%20with%202%20Temperature%20Probe%20Sensors.jpg)
 
 
