@@ -1,6 +1,8 @@
 This DS18B20 compatible Digital Temperature Waterproof Sensor is an accessory to the IBEM.
 
-Can be used to measure external temperatures to the board, such as battery, inverter, charger etc..  Providing easy temperature limit alarm(s) and monitoring.
+Can be used to measure external temperatures to the board, such as battery, inverter, charger etc..  
+
+Provides easy temperature limit alarm(s) and monitoring via the Dallas OneWire Interface.
 
 **Connections**
 
@@ -24,7 +26,11 @@ Acquisition time is typically less than 750ms.
 
 **Example Libraries**
 
+https://github.com/PaulStoffregen/OneWire
+
 https://github.com/milesburton/Arduino-Temperature-Control-Library
+
+https://www.pjrc.com/teensy/td_libs_OneWire.html
 
 
 
