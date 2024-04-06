@@ -11,7 +11,7 @@ A single DC Current Offset is provided in the firmware, to easily 'zero' the cur
 	* _This can be found in the adc.h include file._
 4) Reflash and calibration is complete.
 
-**Read the Zero Current value (in our example it is -1.70A)**
+**Read the Zero Current value (in our prototype example it shows -1.70A)**
 ![OLED Example](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20Current%20Calibration%201%20-%20Base%20Reading%20from%20OLED.jpg)
 
 ![Web Page Example](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20Current%20Calibration%201%20-%20Base%20Reading.png)
