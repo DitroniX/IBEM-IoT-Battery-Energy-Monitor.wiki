@@ -30,7 +30,8 @@ Using good quality Ring Crimp Connectors is the ideal.
 
 ![IBEM Cable Connection M8 Examples](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20Cable%20Connection%20M8%20Examples.jpg)
 
-### Important Note:  The DC positive which powers the board, MUST be via a safety fuse to the battery positive.   A 100mA resettable fused is on the IBEM board itself to protect the IBEM components.
+### Important Note
+The DC positive which powers the board, MUST be via a safety fuse to the battery positive.   A 100mA resettable fused is on the IBEM board itself to protect the IBEM components.
 
 ![IBEM Expanded Example Connections](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20Expanded%20Example%20Connections.png)
 
