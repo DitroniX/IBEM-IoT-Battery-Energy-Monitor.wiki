@@ -1,6 +1,32 @@
 The IBEM board has dual parallel current sensors which are fed into separate ADS1115 channels, to provide an amalgamated current. 
 
-A single DC Current Offset is provided in the firmware, to easily 'zero' the current, whilst maintaining linear current readings.
+**Two DC Current Offsets** are provided in the firmware, to easily 'zero' the current, whilst maintaining linear current readings.  
+
+ - **AUTO**: Primary offset is using the Auto Offset Calibration (added in firmware 240408). 
+	 - Power up the board from USB _only_, ensuring _NO current is flowing_
+	 - Firmware will auto calibrate zero current and write to EEPROM calibration data.
+	 - Once powered from Battery, calibration will automatically ready from EERPOM upon boot.
+ - **MANUAL**: A manual adjustment of the current is provided in the Global.h file.
+
+**For simplicity, the AUTO calibration is the most straight forward.**
+
+
+***
+
+The AUTO process is a simple matter of **powering up the board from USB** and **ensuring that no current is flowing to, or from, the battery** (So if battery/batteries are connected to your inverter/charger, just ensure the isolation switch is open).
+
+Looking at the serial monitor, you will see something like the below.  You can run this multiple times if needed.  
+
+Once the calibration is written to EEPROM, powering up from battery should then read the auto calibrated offset by default.
+
+
+![IBEM Auto Current Zero Calibration via EEPROM](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20Auto%20Current%20Zero%20Calibration%20via%20EEPROM.jpg)
+
+
+***
+
+The MANUAL process is as per below and can also be used to tweak the auto calibration if absolutely needed.
+
 
 **The simple process to calibrate the current on your board is:**
 
