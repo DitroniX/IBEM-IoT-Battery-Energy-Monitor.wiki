@@ -58,7 +58,7 @@ standard.
 
     -   Cross chip CC6921BSO-100A
 
-    -   2 Paralleled sensors providing up to +- 100A (peak +- 200A).
+    -   2 Paralleled sensors providing up to +- 100A (peak +- 150A).
 
     -   2 x M8 Stud Terminations
 
