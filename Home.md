@@ -4,8 +4,8 @@ These GitHub Wiki pages are work-in-progress, as this new board has just been re
 
 ## IBEM ESP32C3 IoT Battery Energy Monitor SDK 
 
-IBEM-ESP32C3-SDK v1 2403-101P
-![Display-Type-B](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-SDK%20v1%202403-101P%20TopBottom.jpg?raw=true)
+IBEM ESP32-C3 board, revision 1.2404.102P
+![Single IBEM ESP32-C3 board with two M8 terminals](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-1%20ESP32-C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20Board.jpg?raw=true)
 
 IBEM-ESP32C3-SDK v1 2403-100 PROTO Bring-Up Test
 ![Display-Type-B](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20Bring-Up%20Test.jpg?raw=true)
