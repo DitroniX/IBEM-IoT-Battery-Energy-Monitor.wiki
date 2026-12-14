@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the IBEM-IoT-Battery-Energy-Monitor wiki!
 
 These GitHub Wiki pages are work-in-progress, as this new board has just been released.
