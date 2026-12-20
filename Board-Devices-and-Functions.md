@@ -1,12 +1,24 @@
 # Board devices and functions
 
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — IBEM Battery Energy Monitor — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.png" alt="IBEM Battery Energy Monitor board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 This is the canonical device reference for **IBEM Battery Energy Monitor**. It explains what the main devices do and how firmware communicates with them. Code READMEs link here rather than maintaining another copy of the inventory.
 
 ## Hardware source and revision
 
-Latest local schematic reviewed: **IBEM-ESP32C3-1 IoT Battery Energy Monitor SDK v1.2404.101P - Schematic.pdf** (1 sheet).
+Latest schematic CAD reviewed for the diagram: **IBEM-ESP32C3-1-N4-SDK v1.2404-102P (Updated Library DX24).sch**. The published 1.2404.102P schematic is available from the schematic page.
 
-The reviewed PDF filename identifies v1.2404.101P, while its title block prints v1.2403.101P. Check the PCB marking and this source document when identifying a physical board.
+An older PDF filename identifies v1.2404.101P, while its title block prints v1.2403.101P. Check the PCB marking and this source document when identifying a physical board.
 
 The fitted components, selected jumpers, and board revision determine the available functions. Optional expansion devices are not automatically fitted.
 

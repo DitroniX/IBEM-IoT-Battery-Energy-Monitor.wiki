@@ -49,3 +49,6 @@ standard.
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
+
+
+[Graphical board diagram and printable PDF](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Schematic diagrams](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM%E2%80%90ESP32C3%E2%80%90SDK-v1-2403%E2%80%90100-PROTO-Schematic)
