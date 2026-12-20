@@ -52,4 +52,6 @@ Temperature:  21.06 Celsius   69.91 Fahrenheit
 _IBEM Proto with 2 Temperature Probe Sensors under test_
 ![IBEM Proto with 2 Temperature Probe Sensors](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20Proto%20with%202%20Temperature%20Probe%20Sensors.jpg)
 
+## Related board reference
 
+[Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
