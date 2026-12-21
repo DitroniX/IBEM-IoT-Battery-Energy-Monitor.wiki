@@ -36,9 +36,9 @@ The fitted components, selected jumpers, and board revision determine the availa
 
 ## Interface and component references
 
-- [IBEM ESP32‐C3 Pin Mapping](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM-ESP32%E2%80%90C3-Pin-Mapping)
-- [IBEM External Waterproof DS18B20‐Compatible Temperature Probe](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM-External-Waterproof-DS18B20%E2%80%90Compatible-Temperature-Probe)
-- [IBEM‐ESP32C3‐SDK v1 2403‐100 PROTO Schematic](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM%E2%80%90ESP32C3%E2%80%90SDK-v1-2403%E2%80%90100-PROTO-Schematic)
+- [IBEM ESP32‐C3 Pin Mapping](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM-ESP32-C3-Pin-Mapping)
+- [IBEM External Waterproof DS18B20‐Compatible Temperature Probe](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM-External-Waterproof-DS18B20-Compatible-Temperature-Probe)
+- [IBEM‐ESP32C3‐SDK v1 2403‐100 PROTO Schematic](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM-ESP32C3-SDK-v1-2403-100-PROTO-Schematic)
 
 ## Firmware and libraries
 
