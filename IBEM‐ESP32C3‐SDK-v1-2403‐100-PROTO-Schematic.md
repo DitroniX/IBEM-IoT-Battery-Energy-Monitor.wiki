@@ -3,9 +3,9 @@
 
 [Board devices and interfaces diagram](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions)
 
-<a href="https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — IBEM Battery Energy Monitor — A3 landscape</a>
+<a href="https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.pdf?v=22f1a568f659e09c" target="_blank" rel="noopener noreferrer">Printable PDF — IBEM Battery Energy Monitor — A3 landscape</a>
 
-<a href="https://raw.githubusercontent.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.png" alt="IBEM Battery Energy Monitor board devices and interfaces diagram" /></a>
+<a href="https://raw.githubusercontent.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.png?v=69f886c111f9bfaa" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/ibem-Board-Devices-and-Interfaces-1.2404.102P-r2.png?v=69f886c111f9bfaa" alt="IBEM Battery Energy Monitor board devices and interfaces diagram" /></a>
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
