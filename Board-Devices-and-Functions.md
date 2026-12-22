@@ -18,7 +18,6 @@ This is the canonical device reference for **IBEM Battery Energy Monitor**. It e
 
 Latest schematic CAD reviewed for the diagram: **IBEM-ESP32C3-1-N4-SDK v1.2404-102P (Updated Library DX24).sch**. The published 1.2404.102P schematic is available from the schematic page.
 
-An older PDF filename identifies v1.2404.101P, while its title block prints v1.2403.101P. Check the PCB marking and this source document when identifying a physical board.
 
 The fitted components, selected jumpers, and board revision determine the available functions. Optional expansion devices are not automatically fitted.
 

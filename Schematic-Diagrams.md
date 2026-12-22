@@ -1,6 +1,6 @@
 # IBEM schematic diagrams
 
-Select the schematic that matches your board revision and fitted ESP32-C3 module. The prototype 1.2403-100 schematic has been withdrawn.
+The published IBEM schematics are the two 1.2404.102P drawings below. Select the drawing for your fitted ESP32-C3-MINI-1 or ESP32-C3-MINI-1U module.
 
 ## Schematic PDF downloads
 
@@ -8,9 +8,8 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 
 | Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
-| ESP32-C3-MINI-1 — 1.2404.102P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not supplied |
 | ESP32-C3-MINI-1U — 1.2404.102P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not supplied |
-| ESP32-C3-MINI-1 — 1.2404.101P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.101P%20-%20Schematic.pdf) | Not supplied |
+| ESP32-C3-MINI-1 — 1.2404.102P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not supplied |
 
 <!-- board-diagram:start -->
 ## Graphical board overview
