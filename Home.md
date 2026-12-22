@@ -2,7 +2,7 @@
 
 Welcome to the IBEM-IoT-Battery-Energy-Monitor wiki!
 
-These GitHub Wiki pages are work-in-progress, as this new board has just been released.
+**Development update — 1 December 2026:** A new IBEM revision is in design, with an ESP32-C6 MCU, new current sensing and RS-485. [Read the project updates](Updates).
 
 ## IBEM ESP32C3 IoT Battery Energy Monitor SDK 
 
