@@ -2,7 +2,7 @@
 
 Graphical device, interface, and power overviews for the board revisions below. Each variant is checked against its own schematic.
 
-[Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions) is the canonical device and firmware reference. [Schematic diagrams](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM-ESP32C3-SDK-v1-2403-100-PROTO-Schematic) provide the component-level wiring.
+[Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions) is the canonical device and firmware reference. [Schematic diagrams](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Schematic-Diagrams) provide the component-level wiring.
 
 ## IBEM Battery Energy Monitor — 1.2404.102P
 
@@ -20,4 +20,4 @@ Graphical device, interface, and power overviews for the board revisions below. 
 ## Related references
 
 - [Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions)
-- [Schematic diagrams](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/IBEM-ESP32C3-SDK-v1-2403-100-PROTO-Schematic)
+- [Schematic diagrams](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Schematic-Diagrams)
