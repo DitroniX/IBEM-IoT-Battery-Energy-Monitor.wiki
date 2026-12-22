@@ -1,16 +1,5 @@
 # IBEM schematic diagrams
 
-The published IBEM schematics are the two 1.2404.102P drawings below. Select the drawing for your fitted ESP32-C3-MINI-1 or ESP32-C3-MINI-1U module.
-
-## Schematic PDF downloads
-
-The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
-
-| Board revision | Colour PDF | BK (black) PDF |
-| --- | --- | --- |
-| ESP32-C3-MINI-1U — 1.2404.102P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not Available |
-| ESP32-C3-MINI-1 — 1.2404.102P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not Available |
-
 <!-- board-diagram:start -->
 ## Graphical board overview
 
@@ -22,3 +11,14 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
+
+The published IBEM schematics are the two 1.2404.102P drawings below. Select the drawing for your fitted ESP32-C3-MINI-1 or ESP32-C3-MINI-1U module.
+
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| ESP32-C3-MINI-1U — 1.2404.102P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not Available |
+| ESP32-C3-MINI-1 — 1.2404.102P | [Colour](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not Available |
