@@ -2,6 +2,12 @@
 
 Welcome to the IBEM-IoT-Battery-Energy-Monitor wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/IBEM-IoT-Battery-Energy-Monitor/) · [FAQ](https://docs.ditronix.net/projects/ibem/FAQ) · [Board devices](https://docs.ditronix.net/projects/ibem/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 **Development update — 1 December 2026:** A new IBEM revision is in design, with an ESP32-C6 MCU, new current sensing and RS-485. [Read the project updates](Updates).
 
 ## IBEM ESP32C3 IoT Battery Energy Monitor SDK 
