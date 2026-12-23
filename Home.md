@@ -1,10 +1,26 @@
-Welcome to the IBEM-IoT-Battery-Energy-Monitor wiki!
+# IBEM Battery Energy Monitor
+
+<!-- ditronix-project-overview -->
+IBEM monitors battery-system voltage and bidirectional DC current, with documentation for the ESP32-C3 board and an ESP32-C6 redesign in progress.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Code docs](https://docs.ditronix.net/code/IBEM-IoT-Battery-Energy-Monitor/) · [FAQ](https://docs.ditronix.net/projects/ibem/FAQ) · [Board devices](https://docs.ditronix.net/projects/ibem/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ibem/Updates) · [Discussions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Documented hardware | ESP32-C3-based battery energy monitor. |
+| Sensing | Bidirectional current sensing and ADS1115 measurements. |
+| Interfaces | USB-C programming, I²C and external temperature-sensor connections. |
+| Power | Battery-derived DC input and USB development power. |
+| Development | ESP32-C6, revised current sensing and RS-485 redesign announced; not the existing C3 specification. |
+<!-- /ditronix-project-at-a-glance -->
 
 **Development update — 1 December 2026:** A new IBEM revision is in design, with an ESP32-C6 MCU, new current sensing and RS-485.
 
